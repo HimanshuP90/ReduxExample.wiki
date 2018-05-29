@@ -6,3 +6,4 @@ Welcome to the ReduxExample wiki!
 * npm i -g create-react-app
 * create-react-app reduxexample
 * npm i redux react-redux redux-thunk (for redux and thunk middleware)
+
