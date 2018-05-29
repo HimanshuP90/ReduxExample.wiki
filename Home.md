@@ -1,2 +1,4 @@
 Welcome to the ReduxExample wiki!
-Firstly Create a basic react application using 'create-react-app 'app-name''
+**Follow below step's for creating application from scratch **
+* npm i -g create-react-app
+* create-react-app reduxexample
